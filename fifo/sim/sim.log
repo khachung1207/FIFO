@@ -1,0 +1,16 @@
+# vsim -debugDB -l sim.log -voptargs="+acc" -assertdebug -c tb -do "log -r /*; run -all; quit" 
+# Start time: 10:12:41 on Nov 30,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt1
+# 
+# ** License Issue: License server does not support this feature (qhsimvl)
+# ** License Issue: Invalid host. (/usr/local/questasim/license.dat)
+# ** License Issue: Invalid host. (/usr/local/questasim/license.dat)
+# ** License Issue: Invalid host. (/usr/local/questasim/license.dat)
+# ** License Issue: Invalid host. (/usr/local/questasim/license.dat)
+# ** License Issue: Invalid host. (/usr/local/questasim/license.dat)
+# ** License Issue: Invalid host. (/usr/local/questasim/license.dat)
+# ** License Issue: Invalid host. (/usr/local/questasim/license.dat)
+# ** Error: Failure to obtain a Verilog simulation license. Unable to checkout any of these license features: 'qhsimvl' or 'msimhdlsim'.
+# Error loading design
+# End time: 10:13:09 on Nov 30,2025, Elapsed time: 0:00:28
+# Errors: 0, Warnings: 0

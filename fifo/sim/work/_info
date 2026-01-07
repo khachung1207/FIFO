@@ -1,0 +1,82 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/mnt/d/Questasim_project/fifo/sim
+T_opt
+!s110 1764355338
+VG^IQ>YTC[3SeA980iMg2`2
+Z2 04 2 4 work tb fast 0
+=1-000ae431a4f1-6929ed09-5a0f2-6049
+!s102 +cover=bcesft
+Z3 !s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +cover=bcesft
+Z4 tCvgOpt 0
+n@_opt
+Z5 OL;O;2021.2_1;73
+R1
+T_opt1
+!s110 1764384236
+VO?TT:JOF?bNTUn[^YQFMY2
+R2
+=1-000ae431a4f1-692a5dec-c2a8-21e
+R3
+o-quiet -auto_acc_if_foreign -work work -debugdb +acc
+R4
+n@_opt1
+R5
+R1
+vfifo
+Z6 !s110 1764473145
+!i10b 1
+!s100 226QA>lPKW2lLZ4>F>FCV0
+IHYcE<Vg9inOMlLI]NT1Db0
+R1
+w1763895633
+8/mnt/d/Questasim_project/fifo/rtl/fifo.v
+F/mnt/d/Questasim_project/fifo/rtl/fifo.v
+!i122 18
+L0 18 110
+Z7 VDg1SIo80bB@j0V0VzS_@n1
+Z8 OL;L;2021.2_1;73
+r1
+!s85 0
+31
+Z9 !s108 1764473145.000000
+!s107 /mnt/d/Questasim_project/fifo/tb/tb_fifo.sv|/mnt/d/Questasim_project/fifo/rtl/fifo.v|
+Z10 !s90 -f|../compile.f|+incdir+../rtl|
+!i113 0
+Z11 !s92 +incdir+../rtl
+R4
+vtb
+DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R6
+!i10b 1
+!s100 1LzQJQ<K3Ug@Hc<j[I3zA0
+IQBQhf34IGHSoaSJJ0n1^;1
+S1
+R1
+w1763895688
+8/mnt/d/Questasim_project/fifo/tb/tb_fifo.sv
+F/mnt/d/Questasim_project/fifo/tb/tb_fifo.sv
+!i122 18
+L0 1 131
+R7
+R8
+r1
+!s85 0
+31
+R9
+Z12 !s107 /mnt/d/Questasim_project/fifo/tb/tb_fifo.sv|/mnt/d/Questasim_project/fifo/rtl/fifo.v|
+R10
+!i113 0
+R11
+R4
